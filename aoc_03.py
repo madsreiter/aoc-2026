@@ -22,13 +22,13 @@ for i in range(len(trees_l)-3):
                     res1 += 1
 
 #
-print("Part 1:")
+# Part 1
 #
 
-print(res1)
+print(f"{res1 = }")
 
 #
-print("Part 2:")
+# Part 2
 #
 
-print(res2)
+print(f"{res2 = }")

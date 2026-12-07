@@ -26,13 +26,15 @@ elements_sorted2 = sorted(counts, key=lambda k: (counts[k], k))
 
 
 #
-print("Part 1:")
+# Part 1
 #
 
-print(math.prod(elements_sorted[-number_elements:]))
+res1 = math.prod(elements_sorted[-number_elements:])
+print(f"{res1 = }")
 
 #
-print("Part 2:")
+# Part 2
 #
 
-print(math.prod(elements_sorted[:number_elements]))
+res2 = math.prod(elements_sorted[:number_elements])
+print(f"{res2 = }")
