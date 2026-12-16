@@ -1,4 +1,4 @@
-import numpy as np
+import numpy
 
 input_name="input07.txt"
 
@@ -26,13 +26,13 @@ for r in rows:
     for n in r:
         locations.setdefault(n, len(locations))
 
-A = np.zeros((len(rows), len(locations)))
+A = numpy.zeros((len(rows), len(locations)))
 for i, r in enumerate(rows):
     for n, c in r.items():
         A[i, locations[n]] = c
-b = np.array(rhs, dtype=float)
+b = numpy.array(rhs, dtype=float)
 
-x = np.linalg.lstsq(A, b, rcond=None)[0].round().astype(int)
+x = numpy.linalg.lstsq(A, b, rcond=None)[0].round().astype(int)
 
 #
 # Part 1
