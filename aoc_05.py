@@ -1,5 +1,3 @@
-import re
-
 input_name="input05.txt"
 
 # Info from assignment text to use in Part 2
@@ -26,7 +24,8 @@ def parse_input(tok):
         return lambda i: int(str(i) + tok)
     raise ValueError(f"Unknown operation: [{tok}]")
 
-transforms = [parse_input(t) for t in re.findall(r"\[(.*?)\]", inp)]
+tokens = [p.split("]")[0] for p in inp.split("[")[1:]]
+transforms = [parse_input(t) for t in tokens]
 
 def sum_outcomes(presses = float('inf'), limit = float('inf')):
     seen = {0}
