@@ -1,5 +1,3 @@
-import math
-
 input_name="input01.txt"
 
 number_elements = 3
@@ -24,17 +22,22 @@ for v in inp:
 
 elements_sorted2 = sorted(counts, key=lambda k: (counts[k], k))
 
+def prod_list(lst):
+    v = 1
+    for l in lst:
+        v *= l
+    return v
 
 #
 # Part 1
 #
 
-res1 = math.prod(elements_sorted[-number_elements:])
+res1 = prod_list(elements_sorted[-number_elements:])
 print(f"{res1 = }")
 
 #
 # Part 2
 #
 
-res2 = math.prod(elements_sorted[:number_elements])
+res2 = prod_list(elements_sorted[:number_elements])
 print(f"{res2 = }")
